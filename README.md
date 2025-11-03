@@ -102,3 +102,5 @@ Ngành Kỹ thuật phần mềm – Trường Đại học Công nghệ Thông 
 
 Thực hiện bởi: HopDT – Faculty of Software Engineering, University of Information Technology (FSE-UIT)
 
+mkdir ./dags ./logs ./plugins
+echo -e "AIRFLOW_UID=$(id -u)\nAIRFLOW_GID=0" > .env

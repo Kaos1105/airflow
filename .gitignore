@@ -1,2 +1,3 @@
-/dags/*
+/dags/__pycache__/
 /models/*
+/logs/*
